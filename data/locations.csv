@@ -1,0 +1,7 @@
+id,name,description,connections
+1,Forest,A dark forest with towering trees.,2,3
+2,Castle,An ancient castle with hidden rooms.,1,4
+3,Riverbank,A flowing river with a small bridge.,1
+4,Dungeon,A damp, scary dungeon under the castle.,2
+
+

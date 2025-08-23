@@ -12,4 +12,3 @@ response = client.completions.create(
     max_tokens=10
 )
 
-print(response.choices[0].text.strip())
