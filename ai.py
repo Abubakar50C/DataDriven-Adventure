@@ -2,13 +2,15 @@ from dotenv import dotenv_values
 from openai import OpenAI
 import pandas as pd
 
+# Load API key
 config = dotenv_values(".env")
 client = OpenAI(api_key=config["OPENAI_API_KEY"])
 
-# Make a completion request
-response = client.completions.create(
-    model="gpt-3.5-turbo-instruct",
-    prompt="Say hello!",
-    max_tokens=10
-)
-
+def get_ai_response(prompt, model="gpt-4"):
+    # Send a prompt to OpenAI and return the AI-generated response.
+    response = client.chat.completions.create(
+        model=model,
+        messages=[{"role": "user", "content": prompt}],
+        max_tokens=150
+    )
+    return response.choices[0].message.content
