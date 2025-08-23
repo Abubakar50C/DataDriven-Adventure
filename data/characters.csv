@@ -1,5 +1,4 @@
 id,name,description,location_id
-1,Goblin,A small green creature, hostile to travelers.,3
-2,Knight,A brave knight guarding the castle.,2
-3,Old Wizard,An elderly wizard with a long beard, offering advice.,1
-4,Dungeon Keeper,A fearsome guard in the dungeon.,4
+1,Goblin,"A small green creature",3
+2,Knight,"A brave knight guarding the castle",2
+3,Old Wizard,"An elderly wizard",1

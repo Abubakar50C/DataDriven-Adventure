@@ -1,11 +1,4 @@
 id,name,description,location_id
-1,Sword,A sharp steel sword, perfect for combat.,2
-2,Healing Potion,Restores 50 HP when used.,1
-3,Key,Opens a locked door in the dungeon.,4
-4,Lantern,Lights up dark areas.,1
-5,Shield,Protects against enemy attacks.,2
-6,Magic Scroll,Contains a spell to reveal hidden secrets.,3
-7,Rope,Useful for climbing or crossing gaps.,3
-8,Coin,A shiny gold coin, can be traded with NPCs.,2
-9,Map,Shows locations you have visited.,1
-10,Dagger,Small and light, good for stealth attacks.,4
+1,Sword,"A sharp steel sword",2
+2,Healing Potion,"Restores 50 HP",1
+3,Key,"Opens a locked door",4
